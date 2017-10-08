@@ -8,3 +8,7 @@ SpeechBubbles represents individual notes as bubbles floating in space. By press
 # How we built it
 We designed the application's interaction in Framer, animated and developed in Unity with the ARKit plugin, and modeled, prototyped, and iterated on assets in Maya and Adobe Creative Suite.
 
+# GitHub For Unity
+Follow the following Two links
+* [GitHub For Unity](https://github.com/github-for-unity/Unity#git-on-macos)
+* [How to Git with Unity](https://robots.thoughtbot.com/how-to-git-with-unity#1-add-unity-specific-gitignore-settings)
